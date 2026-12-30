@@ -1,0 +1,12 @@
+{
+  "name": "yagiz-matematik-macerasi",
+  "private": true,
+  "scripts": {
+    "build": "cd kaynak && python3 build.py",
+    "test": "cd kaynak && node test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^6.0.1",
+    "@fontsource/shantell-sans": "^6.0.1"
+  }
+}
